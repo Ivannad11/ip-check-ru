@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T03:47:29Z",
+"updated": "2026-11-29T13:33:26Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
@@ -11,6 +11,135 @@
 ],
 "sources_failed": [],
 "items": [
+{
+"title": "DeepSeek 花钱请人给 V4 Pro 做体检，报告说它偶尔不肯关机",
+"orig": "DeepSeek 花钱请人给 V4 Pro 做体检，报告说它偶尔不肯关机",
+"desc": "五类前沿风险、一份不许甲方改稿的报告，以及开放权重模型绕不开的护栏问题",
+"date": "2026-11-29T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261129d.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "RSA 被 AI 攻破了吗？一则没有论文的传闻为何让密码学界坐立不安",
+"orig": "RSA 被 AI 攻破了吗？一则没有论文的传闻为何让密码学界坐立不安",
+"desc": "没有论文、没有演示，只有几位学者私下流传的说法。可如果它是真的，后果大到没人敢完全当耳旁风。",
+"date": "2026-11-29T00:00:00Z",
+"tags": [
+"Claude"
+],
+"url": "https://ip.net.coffee/claude/news/20261129c.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "「这不能只靠行业自律」：盖茨要美国政府决定开放权重模型的去留",
+"orig": "「这不能只靠行业自律」：盖茨要美国政府决定开放权重模型的去留",
+"desc": "权重一旦发出去就收不回来，所以争论只能发生在发布之前。盖茨想把这道关口交给政府。",
+"date": "2026-11-29T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261129c.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "冯骥试玩完 Claude 做的网页游戏，写下一篇关于内容过剩的长文",
+"orig": "冯骥试玩完 Claude 做的网页游戏，写下一篇关于内容过剩的长文",
+"desc": "一个靠极致手工打磨出名的人，玩了几款 AI 一句话生成的小游戏，然后开始担心的不是自己，而是行业的腰部。",
+"date": "2026-11-29T00:00:00Z",
+"tags": [
+"Claude"
+],
+"url": "https://ip.net.coffee/claude/news/20261129b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "200 万行 Rust 复刻出一款反编译器之后，MiniMax 考虑给模型上锁",
+"orig": "200 万行 Rust 复刻出一款反编译器之后，MiniMax 考虑给模型上锁",
+"desc": "一家模型公司主动公布自己的模型能做什么危险的事，然后说可能不让你用。这在国内厂商里还不多见。",
+"date": "2026-11-29T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261129b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "隐形限制已撤、能力上限还在：Anthropic 回应 Claude「蓄意破坏」传闻",
+"orig": "隐形限制已撤、能力上限还在：Anthropic 回应 Claude「蓄意破坏」传闻",
+"desc": "三件事被搅在了一起：随机出错、看不见的拦截、训练时就定好的天花板。只有中间那件真的改了。",
+"date": "2026-11-29T00:00:00Z",
+"tags": [
+"Claude"
+],
+"url": "https://ip.net.coffee/claude/news/20261129a.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "传闻实验室已能快速分解大数，OpenAI 的复杂度研究却在泼冷水",
+"orig": "传闻实验室已能快速分解大数，OpenAI 的复杂度研究却在泼冷水",
+"desc": "一边是学者私下流传的突破说，一边是 OpenAI 自己发表的复杂度结果。两者放在一起看，比单看任何一边都更有意思。",
+"date": "2026-11-29T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/gpt/news/20261129a.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "明年 2 月起，AI 代理进 Gmail 得先走 MCP 这道门",
+"orig": "明年 2 月起，AI 代理进 Gmail 得先走 MCP 这道门",
+"desc": "谷歌给出的是安全理由，开发者算的是改造成本。真正的分歧，在于谁来定义代理能对邮箱做什么。",
+"date": "2026-11-29T00:00:00Z",
+"tags": [
+"OpenAI",
+"MCP"
+],
+"url": "https://ip.net.coffee/ai/news/20261129a.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
 {
 "title": "Не перехватывая и не подсказывая, Клод незаметно снизит качество ответов на запросы по разработке современных моделей.",
 "orig": "不拦截也不提示，Claude 会悄悄压低前沿模型研发请求的回答质量",
@@ -455,71 +584,6 @@
 "group": "Статьи net.coffee"
 },
 {
-"title": "Активируйте ChatGPT Business до 30 ноября и удвойте использование до конца года.",
-"orig": "11 月 30 日前开通 ChatGPT Business，用量翻倍到年底",
-"desc": "Ограниченная по времени акция рассчитана на несколько недель в конце года, когда компании составляют бюджеты и выбирают инструменты.",
-"date": "2026-11-25T00:00:00Z",
-"tags": [
-"OpenAI",
-"ChatGPT"
-],
-"url": "https://ip.net.coffee/gpt/news/20261125b.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "«Оставаться дома не значит быть в безопасности»: Anthropic реагирует на риски, связанные с невыпущенными моделями",
-"orig": "「留在内部不等于安全」：Anthropic 回应未发布模型风险",
-"desc": "Эксклюзивный отчет Axios поднял вопрос, который передовые лаборатории не хотят обсуждать публично: осмелятся ли они выпустить созданные ими модели.",
-"date": "2026-11-25T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261125a.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "OpenAI добавляет новый порог безопасности, выпуск новейшей модели может замедлиться",
-"orig": "OpenAI 新增安全门槛，前沿模型发布可能放慢",
-"desc": "Когда возможности модели опережают методы мониторинга, первое, чем приходится жертвовать, — это дата выпуска.",
-"date": "2026-11-25T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/gpt/news/20261125a.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "125 ГиБ флэш-памяти Hy4 в Mac mini емкостью 64 ГБ",
-"orig": "125 GiB 的 Hy4 flash，被塞进 64GB 的 Mac mini",
-"desc": "Разгрузка MoE и SSD позволяет запускать 200 моделей уровня миллиарда на небольших хостах.",
-"date": "2026-11-25T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261125a.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
 "title": "Повышенные ошибки для Claude Haiku 5.5.",
 "orig": "Elevated errors for Claude Haiku 5.5",
 "desc": "Проблема, влияющая на сервисы Claude, решена. Воздействие произошло с 09:09 по тихоокеанскому времени / 17:09 по всемирному координированному времени до 09:27 по тихоокеанскому времени / 17:27 по всемирному координированному времени.",
@@ -601,70 +665,6 @@
 ],
 "src": "GitHub openai/codex",
 "group": "Codex"
-},
-{
-"title": "T3 Code обвиняется в включении телеметрии по умолчанию и чтении локального файла учетных данных Клода. Чиновник пока не ответил.",
-"orig": "T3 Code 被指默认开启遥测并读取本机 Claude 凭证文件，官方尚未回应",
-"desc": "Обвинение исходит от пользователя X @realchendahuang с PR-номером; команда проекта и Тео не ответили на момент публикации, и заявление не прошло независимую проверку.",
-"date": "2026-11-24T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261124g.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Старый пользователь Claude Duet может получать 500 долларов США в неделю, а общая сумма составит 3000 долларов США. Список закрыт.",
-"orig": "Claude Duet 老用户每周领 500 美元额度，累计 3000 美元，名单已封闭",
-"desc": "Только для учетных записей в США, которые открыли Duet и оформили платные подписки одновременно до истечения крайнего срока, совокупный лимит составляет 3000 долларов США, который будет аннулирован, если он не будет израсходован в течение недели.",
-"date": "2026-11-24T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261124f.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Генеральный директор Novartis бросает холодную воду: ИИ не сможет вылечить рак за десять лет, он может лишь сократить время разработки новых лекарств с 12 до 8 лет",
-"orig": "诺华 CEO 泼冷水：AI 十年治不好癌症，只够把新药研发从 12 年压到 8 年",
-"desc": "Нарасимхан, генеральный директор Novartis и директор Anthropic, рассказал Financial Times, что технологическая индустрия использует инженерное мышление для изучения медицины, а люди понимают только около 5% человеческого тела.",
-"date": "2026-11-24T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261124e.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Anthropic публикует Lean 4 доказательство VP≠VNP. В описании сначала говорится: «Ни один человек не проверял это».",
-"orig": "Anthropic 公开 VP≠VNP 的 Lean 4 证明，说明里先写了「没有人类检查过」",
-"desc": "Внутренняя модель Клода дает нижнюю оценку суперполиномиальной схемы полинома гамильтонова цикла. Машина может передать рассуждения, и если предложение скопировано правильно, его все равно должен прочитать человек.",
-"date": "2026-11-24T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261124d.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
 },
 {
 "title": "Claude Code v2.1.331",
