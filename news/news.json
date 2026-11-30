@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T21:49:14Z",
+"updated": "2026-11-30T03:31:06Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
@@ -11,6 +11,38 @@
 ],
 "sources_failed": [],
 "items": [
+{
+"title": "英伟达 AI 芯片怎么分，最后由黄仁勋拍板",
+"orig": "英伟达 AI 芯片怎么分，最后由黄仁勋拍板",
+"desc": "芯片紧缺时，分配是一种权力；一旦可能过剩，它就变成了一种防守。",
+"date": "2026-11-30T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261130c.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "腾讯想让你一整天不碰键盘：AI 语音助手 Chatterfly 今日发布",
+"orig": "腾讯想让你一整天不碰键盘：AI 语音助手 Chatterfly 今日发布",
+"desc": "九月内测、今天正式亮相。腾讯这次卖的不是更准的听写，而是“说完就能用”的成稿。",
+"date": "2026-11-30T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261130b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
 {
 "title": "Ant с открытым исходным кодом Ming-Image 0.2: проектная модель 6B устремляется на вершину списка открытых весов",
 "orig": "蚂蚁开源 Ming-Image 0.2：6B 设计模型冲上开放权重榜首",
@@ -544,38 +576,6 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/gpt/news/20261125d.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "«Средневековое мракобесие»: ЛеКун снова нацелен на генерального директора Anthropic Дарио Амодеи",
-"orig": "「中世纪蒙昧主义」：LeCun 再把矛头对准 Anthropic CEO Dario Amodei",
-"desc": "Только один из трех уровней обвинений может быть проверен; настоящее разногласие заключается в том, где будет проходить тестирование безопасности и экспортный контроль.",
-"date": "2026-11-25T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261125c.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Инцидент «слишком опасно, чтобы не отпускать» семь лет назад был превращен Амодеем ЛеКуном в старую партитуру.",
-"orig": "七年前那次「太危险不全放」，被 LeCun 翻成了 Amodei 的旧账",
-"desc": "Поэтапный выпуск GPT-2 стал отправной точкой «повествования об опасности» и отправной точкой для последующего отказа OpenAI от открытого взвешивания.",
-"date": "2026-11-25T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/gpt/news/20261125c.html",
 "kind": [
 "k-art",
 "статья net.coffee"
