@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T06:03:19Z",
+"updated": "2026-12-04T15:00:52Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
@@ -27,6 +27,39 @@
 ],
 "src": "GitHub openai/codex",
 "group": "Codex"
+},
+{
+"title": "Meta 硬件改围着 Muse 转，搁置的手表重新排期",
+"orig": "Meta 硬件改围着 Muse 转，搁置的手表重新排期",
+"desc": "博斯沃思没有宣布任何新品，但他把「为什么当初不发手表」和「为什么现在可以发」讲成了同一个答案：缺一个只属于 Meta 的东西，Muse 补上了。",
+"date": "2026-12-04T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261204e.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "谷歌搜索 AI 模式加入 Gemini 4 Neon，订阅用户多了一个中间挡位",
+"orig": "谷歌搜索 AI 模式加入 Gemini 4 Neon，订阅用户多了一个中间挡位",
+"desc": "快、中、深三档模型都进了搜索框，可 AI 模式顶部的模型名称一个月前已被拿掉",
+"date": "2026-12-04T00:00:00Z",
+"tags": [
+"OpenAI",
+"Gemini"
+],
+"url": "https://ip.net.coffee/ai/news/20261204d.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
 },
 {
 "title": "«L2 и выше требуют одобрения комитета по этике»: DeepSeek устанавливает ворота для прав на открытый исходный код",
@@ -576,38 +609,6 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/gpt/news/20261202b.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Одна карта Ascend зарабатывает 118 юаней в час: DeepSeek открыл исходный код кода вывода, который работает онлайн",
-"orig": "昇腾单卡每小时进账 118 元：DeepSeek 把线上在跑的推理代码开源了",
-"desc": "Код производственного уровня Shengteng DeepInfer публикуется, и приводится набор онлайн-цифр: средний ввод 98 тыс. токенов, первое слово P50 277 миллисекунд, одиночный поток 138 токенов в секунду.",
-"date": "2026-12-02T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261202b.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Клод садится в Apple Watch. После того, как часы подключены к Интернету, они могут разговаривать, не принося с собой мобильный телефон.",
-"orig": "Claude 登上 Apple Watch，手表联网后不用带手机也能对话",
-"desc": "Официальная версия часов делает только три вещи: говорит, продолжает общаться и одобряет операции; вход и разрешения более жесткие, чем в мобильной версии.",
-"date": "2026-12-02T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261202a.html",
 "kind": [
 "k-art",
 "статья net.coffee"
