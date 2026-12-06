@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T04:00:28Z",
+"updated": "2026-12-06T13:39:54Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
@@ -37,6 +37,39 @@
 "Claude"
 ],
 "url": "https://ip.net.coffee/claude/news/20261206b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "GPT-6.3 疑似灰度，网友拿 Anthropic 上市日期当试金石",
+"orig": "GPT-6.3 疑似灰度，网友拿 Anthropic 上市日期当试金石",
+"desc": "距 6.2 上线不到三周，新版本传闻只有截图和个人测试可依；用时效问题探版本的办法，能看出数据截止日，看不出能力高低。",
+"date": "2026-12-06T00:00:00Z",
+"tags": [
+"OpenAI",
+"Claude"
+],
+"url": "https://ip.net.coffee/gpt/news/20261206b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "公安部查已备案大模型，六成企业训练数据过不了关",
+"orig": "公安部查已备案大模型，六成企业训练数据过不了关",
+"desc": "已备案的大模型和AI服务也被查出问题：训练数据难追溯、等保缺证明、接口缺频控，调用方不能拿上游备案当挡箭牌。",
+"date": "2026-12-06T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261206b.html",
 "kind": [
 "k-art",
 "статья net.coffee"
@@ -595,38 +628,6 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261203d.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Турецкие банки и бразильские юридические технологические компании идут первыми: Claude устанавливается в компьютерных залах клиентов",
-"orig": "土耳其银行和巴西法律科技公司先上：Claude 装进客户自家机房",
-"desc": "Компьютерный зал, электропитание и охлаждение предоставляются клиентом, оборудование, эксплуатация и обслуживание принадлежат AWS, а модель предоставлена Anthropic; даже национальность эксплуатационного и обслуживающего персонала может обсуждаться.",
-"date": "2026-12-03T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261203c.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Приказ о прекращении поставок отозван, OpenAI подписывает новый контракт с SpaceX, Astra остается в Build",
-"orig": "断供令撤回，OpenAI 与 SpaceX 签新约，Astra 留在 Build",
-"desc": "Три месяца назад был применен пункт о смене контроля, чтобы прекратить поставки, но теперь контракт продлен с дополнительными положениями о защите.",
-"date": "2026-12-03T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/gpt/news/20261203c.html",
 "kind": [
 "k-art",
 "статья net.coffee"
