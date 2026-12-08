@@ -1,17 +1,98 @@
 {
-"updated": "2026-12-07T15:38:53Z",
+"updated": "2026-12-08T05:09:38Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
-"Статус OpenAI"
-],
-"sources_failed": [
+"Статус OpenAI",
 "Claude Code",
 "Codex",
 "Gemini CLI",
 "MCP"
 ],
+"sources_failed": [],
 "items": [
+{
+"title": "阿里把单段 AI 视频拉到 45 秒，HappyWan 押注长镜头和多参考",
+"orig": "阿里把单段 AI 视频拉到 45 秒，HappyWan 押注长镜头和多参考",
+"desc": "比 Wan 3.0 再长一半，70 份参考素材瞄准的是角色一致性",
+"date": "2026-12-08T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261208b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "Copilot Fusion 登顶编程代理榜，单任务成本只有 Claude Code 的三分之一",
+"orig": "Copilot Fusion 登顶编程代理榜，单任务成本只有 Claude Code 的三分之一",
+"desc": "排名来自指数改版后的重排，而 Fusion 的模型池里本来就有 Claude",
+"date": "2026-12-08T00:00:00Z",
+"tags": [
+"Claude",
+"Claude Code"
+],
+"url": "https://ip.net.coffee/claude/news/20261208a.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "78% 的美国科技从业者说 AI 让压力更大，裁员和简历筛选里也有它",
+"orig": "78% 的美国科技从业者说 AI 让压力更大，裁员和简历筛选里也有它",
+"desc": "一份 373 人的小样本调查，把 AI 在科技公司里的三个位置连了起来：工位上的加速器、裁员理由里的背景板、招聘入口的筛子。",
+"date": "2026-12-08T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261208a.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "Claude Code v2.1.339",
+"orig": "",
+"desc": "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry · Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy · Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off (anthropics/claude-code#113656)",
+"date": "2026-12-07T21:23:46Z",
+"tags": [
+"Claude Code",
+"Claude"
+],
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+"kind": [
+"k-rel",
+"новая версия"
+],
+"src": "GitHub anthropics/claude-code",
+"group": "Claude Code"
+},
+{
+"title": "Gemini CLI v0.72.1",
+"orig": "",
+"desc": "fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1",
+"date": "2026-12-07T09:17:40Z",
+"tags": [
+"Gemini"
+],
+"url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+"kind": [
+"k-rel",
+"новая версия"
+],
+"src": "GitHub google-gemini/gemini-cli",
+"group": "Gemini CLI"
+},
 {
 "title": "Повышенные ошибки для нескольких моделей",
 "orig": "Elevated errors for multiple models",
@@ -33,7 +114,7 @@
 {
 "title": "Повышенный уровень ошибок в разговорах ChatGPT",
 "orig": "Elevated errors with ChatGPT conversations",
-"desc": "Мы применили меры по смягчению последствий и отслеживаем затронутые службы, чтобы подтвердить восстановление.",
+"desc": "Все затронутые службы снова работают в обычном режиме. Приносим извинения за сбои и ценим ваше терпение.",
 "date": "2026-12-07T02:58:56Z",
 "tags": [
 "OpenAI",
@@ -41,8 +122,8 @@
 ],
 "url": "https://status.openai.com",
 "kind": [
-"k-inc",
-"мелкий сбой · наблюдают"
+"k-ok",
+"мелкий сбой · решено"
 ],
 "src": "status.openai.com",
 "group": "Статус OpenAI"
@@ -540,7 +621,7 @@
 {
 "title": "Периодические ошибки при запуске и возобновлении задач Codex Cloud.",
 "orig": "Intermittent errors starting and resuming Codex Cloud tasks",
-"desc": "Codex Cloud в настоящее время работает нормально. Мы отслеживаем повторение периодических ошибок, влияющих на запуск и возобновление облачных задач. Мы также работаем над изменениями, чтобы уменьшить вероятность и влияние повторения.",
+"desc": "Все затронутые службы снова работают в обычном режиме. Приносим извинения за сбои и ценим ваше терпение.",
 "date": "2026-12-04T19:10:39Z",
 "tags": [
 "OpenAI",
@@ -548,8 +629,8 @@
 ],
 "url": "https://status.openai.com",
 "kind": [
-"k-inc",
-"событие · наблюдают"
+"k-ok",
+"событие · решено"
 ],
 "src": "status.openai.com",
 "group": "Статус OpenAI"
@@ -580,55 +661,6 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261204e.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Режим Google Search AI присоединяется к Gemini 4 Neon, предоставляя подписчикам дополнительную среднюю передачу",
-"orig": "谷歌搜索 AI 模式加入 Gemini 4 Neon，订阅用户多了一个中间挡位",
-"desc": "В поле поиска были введены быстрые, средние и глубокие модели, но название модели вверху режима AI было удалено месяц назад.",
-"date": "2026-12-04T00:00:00Z",
-"tags": [
-"OpenAI",
-"Gemini"
-],
-"url": "https://ip.net.coffee/ai/news/20261204d.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "«L2 и выше требуют одобрения комитета по этике»: DeepSeek устанавливает ворота для прав на открытый исходный код",
-"orig": "「L2 以上要伦理委员会点头」：DeepSeek 给开源权重设了闸",
-"desc": "Компания, известная своим открытым исходным кодом, впервые записала, «когда не открывать исходный код».",
-"date": "2026-12-04T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261204c.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Клод управлял агентом в Terraform, и конфигурация также должна пройти проверку кода.",
-"orig": "Claude 托管智能体进了 Terraform，配置也要过代码评审",
-"desc": "Агент выбирается из консоли, и его конфигурация становится доступной для просмотра и развертывания на складе.",
-"date": "2026-12-04T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261204b.html",
 "kind": [
 "k-art",
 "статья net.coffee"
@@ -1043,23 +1075,6 @@
 ],
 "src": "status.claude.com",
 "group": "Статус Claude"
-},
-{
-"title": "Claude Code v2.1.330",
-"orig": "",
-"desc": "Добавлен вход в организации, управляемые в консоли администрирования предприятия Anthropic: после входа в систему с аутентификацией Claude Claude Code применяет настройки организации и использует ее облачного провайдера или шлюз. · Добавлен мольберт, встроенный мод, который рисует диаграммы по запросу и в соответствии с результатами метрик MCP в Pro, Max и, если доступно, Team и Enterprise в macOS и Linux; отключить автоматические диаграммы в /config · Добавлен CLAUDE_CODE_FULL_SIGN_IN_LINK=1 для печати полной ссылки для входа, если короткая ссылка показывает ошибку или скрипт считывает из нее значения.",
-"date": "2026-11-20T22:32:56Z",
-"tags": [
-"Claude Code",
-"Claude"
-],
-"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
-"kind": [
-"k-rel",
-"новая версия"
-],
-"src": "GitHub anthropics/claude-code",
-"group": "Claude Code"
 },
 {
 "title": "Gemini CLI v0.70.0",
