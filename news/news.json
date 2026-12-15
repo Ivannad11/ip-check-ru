@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T02:05:12Z",
+"updated": "2026-12-15T21:54:51Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
@@ -11,6 +11,89 @@
 ],
 "sources_failed": [],
 "items": [
+{
+"title": "英伟达暂停向中国发货四款合规 AI 芯片",
+"orig": "英伟达暂停向中国发货四款合规 AI 芯片",
+"desc": "L20、RTX Pro 5000、RTX Pro 6000D 被点名，RTX Pro 5500 的 12 月交付取消；一个月内英伟达对华产品线第二次收缩",
+"date": "2026-12-16T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261216a.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "Gemini CLI v0.74.0",
+"orig": "",
+"desc": "fix(core): add a time limit to web search and stop retries on abort · refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime · chore(deps): update workspace dependencies and sandbox runtime pins",
+"date": "2026-12-15T21:16:30Z",
+"tags": [
+"Gemini"
+],
+"url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
+"kind": [
+"k-rel",
+"новая версия"
+],
+"src": "GitHub google-gemini/gemini-cli",
+"group": "Gemini CLI"
+},
+{
+"title": "Some private plugin skills may not load in ChatGPT",
+"orig": "Some private plugin skills may not load in ChatGPT",
+"desc": "We are aware of an issue that may prevent ChatGPT from loading instructions for some private plugin skills, even when they appear installed. We have identified the root cause and are rolling out a fix. We will provide another update as the rollout progresses.",
+"date": "2026-12-15T20:25:28Z",
+"tags": [
+"OpenAI",
+"ChatGPT"
+],
+"url": "https://status.openai.com",
+"kind": [
+"k-inc",
+"мелкий сбой · причина найдена"
+],
+"src": "status.openai.com",
+"group": "Статус OpenAI"
+},
+{
+"title": "Claude Code v2.1.348",
+"orig": "",
+"desc": "Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image · Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it · Added CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP: with it set, claude -p restores a damaged ~/.claude.json from its newest good backup instead of exiting",
+"date": "2026-12-15T20:07:02Z",
+"tags": [
+"Claude Code",
+"Claude"
+],
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+"kind": [
+"k-rel",
+"новая версия"
+],
+"src": "GitHub anthropics/claude-code",
+"group": "Claude Code"
+},
+{
+"title": "Elevated errors with Responses API background mode",
+"orig": "Elevated errors with Responses API background mode",
+"desc": "Все затронутые службы снова работают в обычном режиме. Приносим извинения за сбои и ценим ваше терпение.",
+"date": "2026-12-15T09:46:00Z",
+"tags": [
+"OpenAI",
+"API"
+],
+"url": "https://status.openai.com",
+"kind": [
+"k-ok",
+"мелкий сбой · решено"
+],
+"src": "status.openai.com",
+"group": "Статус OpenAI"
+},
 {
 "title": "Повышенная частота ошибок в ChatGPT и Кодексе.",
 "orig": "Elevated error rates across ChatGPT, Codex",
@@ -30,6 +113,137 @@
 "group": "Статус OpenAI"
 },
 {
+"title": "AI 微缩场景提示词 5 要素与 5 种玩法盘点",
+"orig": "AI 微缩场景提示词 5 要素与 5 种玩法盘点",
+"desc": "只写「移轴」不够：把让人觉得「小」的五条线索写进提示词，再用首尾同帧让小世界动起来。",
+"date": "2026-12-15T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261215z.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "「40 元一秒」的 AI 婚礼视频，这门小生意难在哪",
+"orig": "「40 元一秒」的 AI 婚礼视频，这门小生意难在哪",
+"desc": "开场片按秒收费、婚纱照卷到几十元：中间的差价，买的是叙事能力和那两张不能走样的脸。",
+"date": "2026-12-15T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261215y.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "AI 视频热门玩法盘点：原创 MV、多机位、微缩与一镜到底",
+"orig": "AI 视频热门玩法盘点：原创 MV、多机位、微缩与一镜到底",
+"desc": "原创 MV、多机位、微缩循环、一镜到底、婚礼开场片：热门玩法都有了固定做法，这篇是一张导览图。",
+"date": "2026-12-15T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261215x.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "反重力连不上你的 Chrome？这个不到 1MB 的开源插件补上了短板",
+"orig": "反重力连不上你的 Chrome？这个不到 1MB 的开源插件补上了短板",
+"desc": "内置浏览器登录态是空的，开调试端口又太冒险；一个不申请 debugger 权限的扩展，让反重力直接在你已登录的 Chrome 里干活",
+"date": "2026-12-15T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261215w.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "Gemini 4 缓存写入 1 月 12 日起按 1.25 倍计费，默认开启不变",
+"orig": "Gemini 4 缓存写入 1 月 12 日起按 1.25 倍计费，默认开启不变",
+"desc": "以第三方按标准档位换算的数字为例：基础输入价每百万 token 4 美元的型号，写入将变成约 5 美元、读取约 0.2 美元。具体到每个型号的写入单价，谷歌价格页还没单列，以官方 1.25 倍规则为准。",
+"date": "2026-12-15T00:00:00Z",
+"tags": [
+"OpenAI",
+"Gemini"
+],
+"url": "https://ip.net.coffee/ai/news/20261215e.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "美团把 Codex CLI 装进浏览器：Tabbit 2.0 改名「页问」，文件不出本机",
+"orig": "美团把 Codex CLI 装进浏览器：Tabbit 2.0 改名「页问」，文件不出本机",
+"desc": "新加的「本地任务模式」底层是 Codex CLI，用户指定一个文件夹，AI 就在本机动手",
+"date": "2026-12-15T00:00:00Z",
+"tags": [
+"OpenAI",
+"Codex"
+],
+"url": "https://ip.net.coffee/gpt/news/20261215d.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "等了两年半，Apple Intelligence 国行版先开了个口子：千问进了 Siri",
+"orig": "等了两年半，Apple Intelligence 国行版先开了个口子：千问进了 Siri",
+"desc": "首批功能随 27.3 系列更新推送，比阿里 7 月描述的范围要窄",
+"date": "2026-12-15T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261215d.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "上市前找收入，OpenAI 把 ChatGPT 广告卖到了中国出海代理商手里",
+"orig": "上市前找收入，OpenAI 把 ChatGPT 广告卖到了中国出海代理商手里",
+"desc": "合作方都是给中国企业做海外投放的代理，走的是 Meta 和谷歌早就验证过的路",
+"date": "2026-12-15T00:00:00Z",
+"tags": [
+"OpenAI",
+"ChatGPT"
+],
+"url": "https://ip.net.coffee/gpt/news/20261215c.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
 "title": "У умного тела Gemini есть независимая вкладка, и четыре страны: США, Канада, Австралия и Южная Корея — первыми, кто ее использует.",
 "orig": "Gemini 智能体有了独立标签页，美加澳韩四国先用上",
 "desc": "От экспериментальных функций до резидентных вкладок — Google зарезервировал отдельное место для своих агентов; он выбирает путь авторизованного доступа к своим собственным службам, что является полной противоположностью агентам системного уровня, читающим программы чтения с экрана.",
@@ -47,6 +261,23 @@
 "group": "Статьи net.coffee"
 },
 {
+"title": "Chat 和 Work 合成一个入口：ChatGPT 不再先问你要聊天还是干活",
+"orig": "Chat 和 Work 合成一个入口：ChatGPT 不再先问你要聊天还是干活",
+"desc": "12 月 14 日起先推 Pro，Plus、Business 本周内跟上，Enterprise 还要再等几周",
+"date": "2026-12-15T00:00:00Z",
+"tags": [
+"OpenAI",
+"ChatGPT"
+],
+"url": "https://ip.net.coffee/gpt/news/20261215b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
 "title": "Геометрия 4K, текстуры 8K, до шести эталонных изображений: компания Byte выпускает Seed3D 3.0",
 "orig": "4K 几何、8K 贴图、最多六张参考图：字节发布 Seed3D 3.0",
 "desc": "От создания одного изображения до ввода нескольких представлений Seed3D потребовалось больше года, чтобы завершить три поколения; На этот раз основное внимание уделяется тому, чтобы на обратной стороне больше не требовалось угадывать, а точность текстуры соответствует использованию игр и электронной коммерции.",
@@ -55,6 +286,22 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261215b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "Meta 买书、拆书、扫书喂模型，拿 Anthropic 判例当挡箭牌",
+"orig": "Meta 买书、拆书、扫书喂模型，拿 Anthropic 判例当挡箭牌",
+"desc": "解封文件里的 Project Vellum，几乎是照着 Anthropic 案的裁决逻辑设计出来的",
+"date": "2026-12-15T00:00:00Z",
+"tags": [
+"Claude"
+],
+"url": "https://ip.net.coffee/claude/news/20261215a.html",
 "kind": [
 "k-art",
 "статья net.coffee"
@@ -415,184 +662,6 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/gpt/news/20261212e.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Бывший советник Наделлы обвиняет Microsoft в использовании законодательства о безопасности ИИ для ограничения моделей с открытым весом",
-"orig": "前纳德拉顾问指微软借 AI 安全立法给开放权重模型设上限",
-"desc": "План Microsoft оставляет исключение для модели открытого веса, но это исключение распространяется только на «неграничные» страны; по мнению критиков, настоящий вопрос заключается в том, где провести эту линию",
-"date": "2026-12-12T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261212e.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Зависит ли безопасность от блокады или контроля? Криптозоологи направили совместное письмо в OpenAI",
-"orig": "安全靠封锁还是靠审视？密码学家给 OpenAI 递了一封联名信",
-"desc": "Как только OpenAI заперла в сейф модель, способную обнаружить уязвимости шифрования, исследователь передал письмо: Замок в порядке, но ключ необходимо отдать аудитору.",
-"date": "2026-12-12T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/gpt/news/20261212d.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Kimi K3.1 Pro выполняет логический вывод и тонкую настройку LoRA на суперузле Ascend.",
-"orig": "Kimi K3.1 Pro 在昇腾超节点上跑通推理和 LoRA 微调",
-"desc": "Причина в том, что он был адаптирован в день релиза. Что еще важно на этот раз, так это тонкая настройка: было подтверждено, что LoRA доступен на Atlas 950 SuperPoD со 128 картами.",
-"date": "2026-12-12T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261212d.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "OpenAI хочет позвонить в колокол в начале 2027 года, при этом пороговая стоимость составит более 1,25 триллиона долларов.",
-"orig": "OpenAI 想在 2027 年初敲钟，门槛是高于 1.25 万亿美元的估值",
-"desc": "С «2026 или 2027 года» до «начала 2027 года» график становится все более жестким и жестким, но порог оценки все время растет.",
-"date": "2026-12-12T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/gpt/news/20261212c.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Поставки Shengteng превысили один миллион, а выручка Huawei, как ожидается, впервые превысит один триллион юаней.",
-"orig": "昇腾发货量过百万，华为营收有望首次突破万亿元",
-"desc": "Доход в триллион долларов — это важная веха, но более важным в этой речи является «десять раз за пять лет», установленное для Шэнтэна.",
-"date": "2026-12-12T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261212c.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "«Давайте тоже посмотрим»: криптозоологи совместно просят Anthropic предоставить доступ к передовым моделям",
-"orig": "「让我们也看一眼」：密码学家联名向 Anthropic 要前沿模型访问权",
-"desc": "Неделю назад две лаборатории заявили, что их модели обнаружили уязвимость в алгоритме шифрования и немедленно ограничили доступ; теперь настала очередь криптографического сообщества запросить ключ.",
-"date": "2026-12-12T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261212b.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "На 42% меньше целевого показателя четвертого квартала, OpenAI делает ставку на рост в пользу следующей модели",
-"orig": "离第四季度目标差 42%，OpenAI 把增长押在下一个模型上",
-"desc": "Волна роста после выпуска GPT-6 не продолжилась, и кривая доходов OpenAI все больше напоминала ступенчатую линию после выпуска модели.",
-"date": "2026-12-12T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/gpt/news/20261212b.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "20 000 аккаунтов AI были забанены, а Билибили дал слово большой жирной рыбе в области комментариев.",
-"orig": "两万个 AI 账号被禁言，B站给评论区的大肥鱼划线",
-"desc": "Билибили потребовалось меньше месяца, чтобы пройти путь от выпуска анкеты для сбора мнений в ноябре до обязательной маркировки, складывания комментариев и запрета партии.",
-"date": "2026-12-12T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261212b.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Соучредитель Anthropic Том Браун раздаст одну акцию почти 20 миллионам детей в США",
-"orig": "Anthropic 联合创始人 Tom Brown 向近 2000 万美国儿童各送一股",
-"desc": "У каждого человека есть одна акция, а общее количество акций приближается к 20 миллионам, что составляет примерно 2,4 миллиарда долларов США, исходя из цены акций на пятницу. Сколько будет общая сумма пожертвования и когда оно будет получено, пока не сообщается.",
-"date": "2026-12-12T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261212a.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "GPT-6.3 Astra онлайн: можно слушать аудио и смотреть видео напрямую, цена API не изменилась",
-"orig": "GPT-6.3 Astra 上线：能直接听音频看视频，API 价格没动",
-"desc": "Аудио и видео больше не нужно предварительно конвертировать в текст и снимки экрана. Кодекс также может позволить модели работать непрерывно в течение целого дня; чиновник пока не уточнил, как взимать поминутную плату.",
-"date": "2026-12-12T00:00:00Z",
-"tags": [
-"OpenAI",
-"API"
-],
-"url": "https://ip.net.coffee/gpt/news/20261212a.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Xianyu очищает ключи API крупных моделей и бизнес по передаче, а также одинаково относится к отечественным и зарубежным моделям.",
-"orig": "闲鱼清理大模型 API 密钥与中转生意，境内外模型一视同仁",
-"desc": "Было названо шесть категорий продуктов, наиболее достойными внимания являются API-ключи и трансферы: в анонсе явно не делается различие между отечественными и зарубежными моделями.",
-"date": "2026-12-12T00:00:00Z",
-"tags": [
-"OpenAI",
-"API"
-],
-"url": "https://ip.net.coffee/ai/news/20261212a.html",
 "kind": [
 "k-art",
 "статья net.coffee"
@@ -1027,23 +1096,6 @@
 "group": "Статус OpenAI"
 },
 {
-"title": "Claude Code v2.1.336",
-"orig": "",
-"desc": "Добавлены перехватчики и строка состояния к настройкам, которые Клод Код применяет из организации, управляемой в консоли администратора предприятия Anthropic, включая перехватчики, уже сохраненные в консоли. · Добавлена поддержка базового URL-адреса на соединениях Amazon Bedrock, Mantle, Google Cloud Agent Platform и Microsoft Foundry в организациях, управляемых в консоли администратора предприятия Anthropic. · Добавлен вход в систему поставщика удостоверений для прокси-сервера Amazon Bedrock в консоли администратора предприятия: запустите /login, как только администратор зарегистрирует /шлюз-вход/адрес обратного вызова",
-"date": "2026-12-03T20:16:11Z",
-"tags": [
-"Claude Code",
-"Claude"
-],
-"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-"kind": [
-"k-rel",
-"новая версия"
-],
-"src": "GitHub anthropics/claude-code",
-"group": "Claude Code"
-},
-{
 "title": "Gemini CLI v0.72.0",
 "orig": "",
 "desc": "Журнал изменений для версии 0.70.0 · исправление (ядро): обработка вложенных отрицаний .gitignore в шаблонах dir/ · исправление (cli): расширение путей Windows, относящихся к дому, с помощью тильды и обратной косой черты",
@@ -1162,24 +1214,6 @@
 "group": "Статус OpenAI"
 },
 {
-"title": "Повышенный уровень ошибок при загрузке или возобновлении разговоров в ChatGPT Work и Codex.",
-"orig": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
-"desc": "Все затронутые службы теперь полностью восстановлены.",
-"date": "2026-11-30T14:50:30Z",
-"tags": [
-"OpenAI",
-"Codex",
-"ChatGPT"
-],
-"url": "https://status.openai.com",
-"kind": [
-"k-ok",
-"мелкий сбой · решено"
-],
-"src": "status.openai.com",
-"group": "Статус OpenAI"
-},
-{
 "title": "Ухудшена производительность Claude Fable 5.2.",
 "orig": "Degraded performance for Claude Fable 5.2",
 "desc": "Проблема с claude.ai решена. Воздействие произошло с 02:20 по тихоокеанскому времени / 10:20 по всемирному координированному времени до 02:40 по тихоокеанскому времени / 10:40 по всемирному координированному времени.",
@@ -1196,23 +1230,6 @@
 ],
 "src": "status.claude.com",
 "group": "Статус Claude"
-},
-{
-"title": "Повышенный уровень ошибок в обзорах Codex GitHub и слияниях запросов на включение",
-"orig": "Elevated errors with Codex GitHub reviews and pull request merges",
-"desc": "Сбои в работе службы GitHub устранены. Автоматизированные проверки и слияния запросов на извлечение GitHub Codex работают нормально.",
-"date": "2026-11-25T16:27:02Z",
-"tags": [
-"OpenAI",
-"Codex"
-],
-"url": "https://status.openai.com",
-"kind": [
-"k-ok",
-"мелкий сбой · решено"
-],
-"src": "status.openai.com",
-"group": "Статус OpenAI"
 },
 {
 "title": "Повышенные ошибки для нескольких моделей",
