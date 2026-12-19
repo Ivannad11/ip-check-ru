@@ -1,16 +1,49 @@
 {
-"updated": "2026-12-19T14:18:10Z",
+"updated": "2026-12-19T19:10:23Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
-"Статус OpenAI",
+"Статус OpenAI"
+],
+"sources_failed": [
 "Claude Code",
 "Codex",
 "Gemini CLI",
 "MCP"
 ],
-"sources_failed": [],
 "items": [
+{
+"title": "AI 漫画分镜留白往哪边，谁来动？",
+"orig": "AI 漫画分镜留白往哪边，谁来动？",
+"desc": "纸鸢往左飞就把左边空出来，角色要大动就把镜头钉住，两边一起大动更容易糊线",
+"date": "2026-12-20T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261220q.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "Some users unable to sign in with Apple on the Claude iOS app",
+"orig": "Some users unable to sign in with Apple on the Claude iOS app",
+"desc": "We are investigating an issue with Sign in with Apple on the Claude iOS app, which is causing some sign-in attempts to fail. Sign in with Apple on claude.ai in a web browser is not affected. We will provide an update as soon as possible.",
+"date": "2026-12-19T17:55:43.013Z",
+"tags": [
+"Claude"
+],
+"url": "https://stspg.io/l42xrw8rf59h",
+"kind": [
+"k-inc",
+"мелкий сбой · разбираются"
+],
+"src": "status.claude.com",
+"group": "Статус Claude"
+},
 {
 "title": "Три источника живых изображений: как выбрать между съемкой на мобильный телефон, конвертацией видео и генерацией искусственного интеллекта",
 "orig": "实况图三条来路：手机拍、视频转和 AI 生成怎么选",
@@ -577,22 +610,6 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261218m.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Huawei удваивает план по поставкам чипов искусственного интеллекта до 2 миллионов в 2027 году, поставки HBM становятся самой большой переменной",
-"orig": "华为 2027 年 AI 芯片出货目标翻倍至 200 万颗，HBM 供应成最大变数",
-"desc": "В этом году компания Ascend поставила более 1 миллиона устройств. Узким местом в следующем году станет память, а не сам чип.",
-"date": "2026-12-18T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261218e.html",
 "kind": [
 "k-art",
 "статья net.coffee"
@@ -1477,24 +1494,6 @@
 "API"
 ],
 "url": "https://stspg.io/264r547qtkky",
-"kind": [
-"k-ok",
-"крупный сбой · решено"
-],
-"src": "status.claude.com",
-"group": "Статус Claude"
-},
-{
-"title": "Повышенные ошибки на сайтах claude.ai, Claude Code и Platform.claude.com.",
-"orig": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-"desc": "Проблема, затрагивающая сайты claude.ai и Claude Cowork, решена.",
-"date": "2026-11-13T09:58:58.057Z",
-"tags": [
-"Claude",
-"Claude Code",
-"API"
-],
-"url": "https://stspg.io/6kqyd0c5b1gr",
 "kind": [
 "k-ok",
 "крупный сбой · решено"
