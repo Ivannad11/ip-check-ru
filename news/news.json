@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T22:16:30Z",
+"updated": "2026-12-20T01:11:05Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
@@ -11,6 +11,38 @@
 ],
 "sources_failed": [],
 "items": [
+{
+"title": "Elevated errors and latency across several APIs",
+"orig": "Elevated errors and latency across several APIs",
+"desc": "We’re investigating elevated errors affecting Live session creation, Realtime call creation, and some Moderations API requests. Some Embeddings and Chat Completions requests are also taking longer than usual. We’ll provide another update within 30 minutes.",
+"date": "2026-12-20T01:03:17Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://status.openai.com",
+"kind": [
+"k-inc",
+"крупный сбой · разбираются"
+],
+"src": "status.openai.com",
+"group": "Статус OpenAI"
+},
+{
+"title": "AI 漫画动画画崩了，按三层来排查",
+"orig": "AI 漫画动画画崩了，按三层来排查",
+"desc": "先查分镜静帧，再查单个镜头，最后查镜头之间，哪一层出问题就在哪一层改",
+"date": "2026-12-20T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261220s.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
 {
 "title": "При создании анимации AI для черновиков веб-сайтов и комиксов сначала следует внести два изменения.",
 "orig": "网点稿和条漫做 AI 动画，先改两处",
@@ -593,22 +625,6 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261218q.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Muse Video 2 продолжает писать короткие видеоролики в четыре этапа",
-"orig": "Muse Video 2 续写拼短片分四步",
-"desc": "Полные шаги по разбору сценария, соединению персонажей с тремя эталонными изображениями, пересказу финала после продолжения, а затем объединению стиля и звука в программном обеспечении для редактирования.",
-"date": "2026-12-18T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261218p.html",
 "kind": [
 "k-art",
 "статья net.coffee"
@@ -1208,23 +1224,6 @@
 "kind": [
 "k-ok",
 "мелкий сбой · решено"
-],
-"src": "status.openai.com",
-"group": "Статус OpenAI"
-},
-{
-"title": "Повышенная частота ошибок в API агентов.",
-"orig": "Elevated error rates in the Agents API",
-"desc": "Все затронутые службы снова работают в обычном режиме с 16:30 по тихоокеанскому стандартному времени 4 декабря. Приносим извинения за сбои и ценим ваше терпение.",
-"date": "2026-12-04T22:46:18Z",
-"tags": [
-"OpenAI",
-"API"
-],
-"url": "https://status.openai.com",
-"kind": [
-"k-ok",
-"крупный сбой · решено"
 ],
 "src": "status.openai.com",
 "group": "Статус OpenAI"
