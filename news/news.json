@@ -1,16 +1,33 @@
 {
-"updated": "2026-12-22T02:43:53Z",
+"updated": "2026-12-22T10:29:25Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
-"Статус OpenAI",
+"Статус OpenAI"
+],
+"sources_failed": [
 "Claude Code",
 "Codex",
 "Gemini CLI",
 "MCP"
 ],
-"sources_failed": [],
 "items": [
+{
+"title": "AI 运镜提示词速查：12 个常用镜头的中英写法",
+"orig": "AI 运镜提示词速查：12 个常用镜头的中英写法",
+"desc": "推和变焦不是一回事，摇和移也不是：先把术语分清，再抄 12 条在图生视频里跑得稳的中英写法。",
+"date": "2026-12-22T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261222z.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
 {
 "title": "Как создать реле с задержкой в AI, не пропуская шаги",
 "orig": "AI 建造延时怎么分段接力不跳步",
@@ -68,6 +85,86 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261222p.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "Claude 付费套餐假期用量减半计算，持续到 1 月 4 日",
+"orig": "Claude 付费套餐假期用量减半计算，持续到 1 月 4 日",
+"desc": "上限没变，计数打了五折；另外附送一次需要手动领取的重置",
+"date": "2026-12-22T00:00:00Z",
+"tags": [
+"Claude"
+],
+"url": "https://ip.net.coffee/claude/news/20261222e.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "约饭不用自己出面了，Meta 上线 Muse Network 让智能体互相对接",
+"orig": "约饭不用自己出面了，Meta 上线 Muse Network 让智能体互相对接",
+"desc": "两个人的 AI 助理开始直接对话，人只负责点头和旁观",
+"date": "2026-12-22T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261222e.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "从 12% 降到 0.3%，Anthropic 首个 14 天“限速”试点交卷",
+"orig": "从 12% 降到 0.3%，Anthropic 首个 14 天“限速”试点交卷",
+"desc": "新模型出炉后的头两周只准做安全研究，数据显示能力研究基本停住了",
+"date": "2026-12-22T00:00:00Z",
+"tags": [
+"Claude"
+],
+"url": "https://ip.net.coffee/claude/news/20261222d.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "月之暗面首个 Flash 模型 Kimi K3.2 Flash 上线，输出每百万 8 元",
+"orig": "月之暗面首个 Flash 模型 Kimi K3.2 Flash 上线，输出每百万 8 元",
+"desc": "百万上下文、能看图看视频，月之暗面把速度档单独拆了出来",
+"date": "2026-12-22T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261222d.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "Anthropic 改写 Claude 宪法，让它在 AI 团队里学会说不",
+"orig": "Anthropic 改写 Claude 宪法，让它在 AI 团队里学会说不",
+"desc": "新条款针对的不是用户，而是另一个 AI 递过来的指令",
+"date": "2026-12-22T00:00:00Z",
+"tags": [
+"Claude"
+],
+"url": "https://ip.net.coffee/claude/news/20261222c.html",
 "kind": [
 "k-art",
 "статья net.coffee"
@@ -426,102 +523,6 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261220s.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "При создании анимации AI для черновиков веб-сайтов и комиксов сначала следует внести два изменения.",
-"orig": "网点稿和条漫做 AI 动画，先改两处",
-"desc": "Покрытие всей страницы насыщенными цветами приведет к сглаживанию линий и точек, а растяжение вертикальной сетки для расширения символов приведет к их деформации. Оба шага необходимо выполнить до перемещения.",
-"date": "2026-12-20T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261220r.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "В какую сторону раскадровка комиксов ИИ должна оставлять пустое пространство и кто будет его перемещать?",
-"orig": "AI 漫画分镜留白往哪边，谁来动？",
-"desc": "Когда змей летит влево, оставьте левую сторону свободной. Если персонажу хочется сильно двигаться, закрепите камеру. Если обе стороны будут двигаться вместе, линии будет легче размыть.",
-"date": "2026-12-20T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261220q.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Четыре шага, чтобы предотвратить возврат стиля видео AI",
-"orig": "四步防住 AI 视频画风回漂",
-"desc": "Глина и акварель, которые так хороши на этапе неподвижного кадра, становятся гладкими, как только переносится видео? Проблема в основном заключается в действиях, словах и кадрах.",
-"date": "2026-12-20T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261220p.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Статья OpenAI утверждает, что доказала уравнение ранга гипотезы BSD, но математическое сообщество пока не кивнуло.",
-"orig": "OpenAI 论文称证明 BSD 猜想秩等式，数学界还没点头",
-"desc": "Прикрепление Lean-кода не означает, что проблема решена; Процесс выявления «Проблемы тысячелетия» измеряется годами",
-"date": "2026-12-20T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/gpt/news/20261220b.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "The Atlantic отметила, что регулирование китайских ИИ-чипов контрпродуктивно",
-"orig": "《大西洋月刊》评论称对华 AI 芯片管制适得其反",
-"desc": "Инженер-чип и ученый-международник стояли рядом и говорили одно и то же: стена вытеснила заводы на противоположной стороне.",
-"date": "2026-12-20T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261220b.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Разработчик выпускает лицензию MIT + NO CLAUDE, исключая только Anthropic",
-"orig": "开发者发布 MIT + NO CLAUDE 许可证，把 Anthropic 单独排除在外",
-"desc": "Условия скопированы из MIT, только с одним названным исключением; он не может заблокировать данные обучения, но записывает недовольство сообщества в файл LICENSE.",
-"date": "2026-12-20T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261220a.html",
 "kind": [
 "k-art",
 "статья net.coffee"
