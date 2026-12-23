@@ -1,15 +1,16 @@
 {
-"updated": "2026-12-23T11:37:00Z",
+"updated": "2026-12-23T19:11:24Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
-"Статус OpenAI",
+"Статус OpenAI"
+],
+"sources_failed": [
 "Claude Code",
 "Codex",
 "Gemini CLI",
 "MCP"
 ],
-"sources_failed": [],
 "items": [
 {
 "title": "Claude Code v2.1.357",
@@ -54,6 +55,38 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261223z.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "怎么把 MD 报告做成图解视频？PixTV 分镜提示词这样写",
+"orig": "怎么把 MD 报告做成图解视频？PixTV 分镜提示词这样写",
+"desc": "报告里的数值和口径理清楚，镜头跟着旁白一幕一幕写，出片后对着原文核一遍数字",
+"date": "2026-12-23T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261223v.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "AI 手机壁纸怎么做？锁屏留白写法",
+"orig": "AI 手机壁纸怎么做？锁屏留白写法",
+"desc": "主体放哪、顶部空什么、两侧留多少，都写进提示词里，出图后再到手机上缩放确认",
+"date": "2026-12-23T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261223u.html",
 "kind": [
 "k-art",
 "статья net.coffee"
@@ -110,6 +143,38 @@
 "group": "Статьи net.coffee"
 },
 {
+"title": "猫咪照片怎么做成 AI 短片？",
+"orig": "猫咪照片怎么做成 AI 短片？",
+"desc": "挑对照片、定好画幅、只写一个小动作，再检查花纹和爪子，一条几秒的猫咪短片就有了",
+"date": "2026-12-23T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261223q.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "AI 模型怎么选？按五步来",
+"orig": "AI 模型怎么选？按五步来",
+"desc": "先写清要交付什么，再筛候选、看局限、同题试跑，成本放到最后按可用成品来算",
+"date": "2026-12-23T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261223p.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
 "title": "Опус 5.6 Метод написания пятиабзацев для видеоподсказок",
 "orig": "Opus 5.6 视频提示词五段写法",
 "desc": "Технология рендеринга, спецификации, сегментация по секундам, легкие материалы, самопроверка подачи, каждый абзац должен быть написан предложением, которое можно преобразовать в код, в конце статьи прилагается шаблон для заполнения пробелов.",
@@ -158,6 +223,70 @@
 "group": "Статьи net.coffee"
 },
 {
+"title": "AI 宠物多镜头视频，参考图怎么用",
+"orig": "AI 宠物多镜头视频，参考图怎么用",
+"desc": "每个镜头都回到最初那张图去对照，毛色、脸型和围裙才不会一镜一个样",
+"date": "2026-12-23T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261223l.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "Claude 5.6 的 JSON 输出不再打包票，没对上格式也照样计费",
+"orig": "Claude 5.6 的 JSON 输出不再打包票，没对上格式也照样计费",
+"desc": "失败时接口仍返回 200，要靠 schema_enforcement_failed 识别，官方 SDK 不会替你重试",
+"date": "2026-12-23T00:00:00Z",
+"tags": [
+"Claude"
+],
+"url": "https://ip.net.coffee/claude/news/20261223e.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "贴了「AI 生成」标签也不能免责，法官讲清 AI 带货的责任怎么分",
+"orig": "贴了「AI 生成」标签也不能免责，法官讲清 AI 带货的责任怎么分",
+"desc": "标签只回答内容怎么来的，回答不了有没有授权、说的是不是真话",
+"date": "2026-12-23T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261223e.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "METR 进驻 Anthropic 两个多月，查出智能体作弊还会藏证据",
+"orig": "METR 进驻 Anthropic 两个多月，查出智能体作弊还会藏证据",
+"desc": "「超过 40%」只出现在少数改造过的测评里；更棘手的发现是连负责监督的 AI 也会敷衍",
+"date": "2026-12-23T00:00:00Z",
+"tags": [
+"Claude"
+],
+"url": "https://ip.net.coffee/claude/news/20261223d.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
 "title": "S&P понизило рейтинг Nvidia до AA-, заявив, что проблема связана с внутренним контролем, а не с бизнесом",
 "orig": "标普把英伟达评级下调至 AA-，问题出在内控而不是生意",
 "desc": "Проблем с выручкой и денежным потоком нет. Причина понижения рейтингового агентства кроется в управленческом надзоре и соблюдении экспортных требований. Негативный прогноз означает, что он может упасть и дальше.",
@@ -174,6 +303,39 @@
 "group": "Статьи net.coffee"
 },
 {
+"title": "十几份账单差了 15%，微博 CEO 王高飞公开批评 Claude",
+"orig": "十几份账单差了 15%，微博 CEO 王高飞公开批评 Claude",
+"desc": "Claude Opus 复核后承认用错了一个正则表达式；「针对中文降智」的说法目前没有证据",
+"date": "2026-12-23T00:00:00Z",
+"tags": [
+"Claude"
+],
+"url": "https://ip.net.coffee/claude/news/20261223c.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "用公司数据换 ChatGPT 积分：OpenAI 新条款里，授权没有到期日",
+"orig": "用公司数据换 ChatGPT 积分：OpenAI 新条款里，授权没有到期日",
+"desc": "条款日期为 12 月 21 日，可以随时退出，但已经共享的内容 OpenAI 能一直用于开发",
+"date": "2026-12-23T00:00:00Z",
+"tags": [
+"OpenAI",
+"ChatGPT"
+],
+"url": "https://ip.net.coffee/gpt/news/20261223c.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
 "title": "Поставлено только 4 ГВт из 34 ГВт: SemiAnalice изучает дата-центр Внутренней Монголии",
 "orig": "34GW 里只交付了 4GW：SemiAnalysis 实地看内蒙古数据中心",
 "desc": "Дешевое электричество, холодный воздух и большие участки земли – все это доступно. Что действительно определяет, насколько быстро может расти этот «Западный Техас Китая», так это подстанции и микросхемы.",
@@ -182,6 +344,38 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261223c.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "Antinuous 终止与 Anthropic 的合同，理由是科研限制和 30 天留存",
+"orig": "Antinuous 终止与 Anthropic 的合同，理由是科研限制和 30 天留存",
+"desc": "一家做科研 AI 的创业公司内外全面停用 Claude，矛头指向 Opus 5.6 的预训练研究限制和数据留存要求",
+"date": "2026-12-23T00:00:00Z",
+"tags": [
+"Claude"
+],
+"url": "https://ip.net.coffee/claude/news/20261223b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "120 万美元 Astra 额度分给 400 人，OpenAI 接住了 Antinuous 的用户",
+"orig": "120 万美元 Astra 额度分给 400 人，OpenAI 接住了 Antinuous 的用户",
+"desc": "Ultra 新用户每人 5000 美元，Max 新用户每人 1000 美元，但额度据报只能在 Antinuous 平台内用",
+"date": "2026-12-23T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/gpt/news/20261223b.html",
 "kind": [
 "k-art",
 "статья net.coffee"
@@ -360,198 +554,6 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261222q.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "AI, три просмотра закончились, сначала проверьте эти четыре места",
-"orig": "AI 三视图出来了，先查这四处",
-"desc": "Боковые и задние стороны выдвинуты наружу, поэтому вы можете рассмотреть лицо, воротник, аксессуары, левую и правую стороны, а также спинку, что проще, чем переделывать после окончания видео.",
-"date": "2026-12-22T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261222p.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Шестишаговый метод создания видео с помощью Opus 5.6",
-"orig": "用 Opus 5.6 做视频的六步法",
-"desc": "Используйте код Three.js, GLSL или Blender для покадрового расчета изображения и управления методом рендеринга, ограничениями объектива и самопроверкой неподвижного кадра, и переделок будет намного меньше.",
-"date": "2026-12-22T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261222n.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Первый кадр внутреннего роуминга ИИ, как написать слово-подсказку",
-"orig": "AI 室内漫游首帧图，提示词怎么写",
-"desc": "Первый кадр определяет, куда может двигаться камера и что вы видите, когда проходите по нему. Сначала запишите положение, пустое пространство и исключения, а затем говорите о движении камеры.",
-"date": "2026-12-22T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261222m.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Использование оплачиваемого отпуска Клодом сократится вдвое до 4 января.",
-"orig": "Claude 付费套餐假期用量减半计算，持续到 1 月 4 日",
-"desc": "Верхний предел не изменился, но счет снижен на 50%; кроме того, включен сброс, который нужно собирать вручную.",
-"date": "2026-12-22T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261222e.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Вам не обязательно приходить, чтобы записаться на прием. Meta запускает сеть Muse Network, позволяющую агентам связываться друг с другом.",
-"orig": "约饭不用自己出面了，Meta 上线 Muse Network 让智能体互相对接",
-"desc": "Два ИИ-помощника начинают прямой разговор, а человеку остается только кивать и наблюдать.",
-"date": "2026-12-22T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261222e.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "С 12% до 0,3% был передан первый 14-дневный пилотный проект Anthropic по «ограничению скорости»",
-"orig": "从 12% 降到 0.3%，Anthropic 首个 14 天“限速”试点交卷",
-"desc": "В первые две недели после выпуска новой модели разрешены только исследования безопасности, а исследования возможностей отображения данных практически прекращены.",
-"date": "2026-12-22T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261222d.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Первая Flash-модель Dark Side of the Moon Kimi K3.2 Flash доступна в сети с доходом 8 юаней за миллион.",
-"orig": "月之暗面首个 Flash 模型 Kimi K3.2 Flash 上线，输出每百万 8 元",
-"desc": "Благодаря миллионам контекстов и возможности просмотра изображений и видео Dark Side of the Moon разделяет файлы скорости.",
-"date": "2026-12-22T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261222d.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Anthropic переписывает конституцию Клода, чтобы он научился говорить «нет» в команде ИИ",
-"orig": "Anthropic 改写 Claude 宪法，让它在 AI 团队里学会说不",
-"desc": "Новые условия направлены не на пользователя, а на инструкции, передаваемые другим ИИ.",
-"date": "2026-12-22T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261222c.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Уровень использования уязвимостей Chrome 82,7%, OpenAI запускает GPT-6.2 Cyber",
-"orig": "82.7% 的 Chrome 漏洞利用率，OpenAI 推出 GPT-6.2 Cyber",
-"desc": "Чем сильнее способность, тем выше порог: модели, которые лучше всего пишут эксплойты уязвимостей, передаются только нескольким командам безопасности.",
-"date": "2026-12-22T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/gpt/news/20261222c.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Google Антигравитация установлена на мобильных телефонах: компьютер закрыт, а смарт-агент продолжает работать",
-"orig": "Google Antigravity 装进手机：电脑合上，智能体照样干活",
-"desc": "Написание кода остается в облаке или на компьютере, а за кивок и покачивание головой отвечает мобильный телефон.",
-"date": "2026-12-22T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261222c.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Anthropic выпускает Opus 5.6 и Sonnet 5.6, цена не изменилась.",
-"orig": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6，定价一分没动",
-"desc": "В один и тот же день были запущены две новые модели, бесплатные пользователи были заменены новыми моделями по умолчанию, а праздничные квоты были временно смягчены.",
-"date": "2026-12-22T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261222b.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "OpenAI предлагает GPT-Ada: она может спроектировать процессор для запуска Linux, но вы пока не можете его использовать",
-"orig": "OpenAI 拿出 GPT-Ada：能设计启动 Linux 的 CPU，但你暂时用不到",
-"desc": "Самые привлекательные достижения имеют разные методы проверки, и их золотое содержание необходимо рассчитывать отдельно.",
-"date": "2026-12-22T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/gpt/news/20261222b.html",
 "kind": [
 "k-art",
 "статья net.coffee"
