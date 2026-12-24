@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T23:46:14Z",
+"updated": "2026-12-24T06:21:43Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
@@ -11,6 +11,23 @@
 ],
 "sources_failed": [],
 "items": [
+{
+"title": "Claude Code v2.1.358",
+"orig": "",
+"desc": "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing",
+"date": "2026-12-24T03:55:01Z",
+"tags": [
+"Claude Code",
+"Claude"
+],
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+"kind": [
+"k-rel",
+"новая версия"
+],
+"src": "GitHub anthropics/claude-code",
+"group": "Claude Code"
+},
 {
 "title": "Как создать рекламный видеоролик AI с несколькими изображениями продуктов? PixTV использует @Picture 1 для организации порядка появления.",
 "orig": "多张商品图怎么做 AI 广告视频？PixTV 用 @图1 排出场顺序",
@@ -28,6 +45,22 @@
 "group": "Статьи net.coffee"
 },
 {
+"title": "小狗长大 AI 首尾帧视频怎么做",
+"orig": "小狗长大 AI 首尾帧视频怎么做",
+"desc": "两张同机位的图加一段过渡提示词，发布时把「AI 模拟」写在看得见的地方",
+"date": "2026-12-24T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261224s.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
 "title": "Видео с питомцем AI отменено, какое слово-подсказку мне следует изменить?",
 "orig": "AI 宠物视频翻车，改哪句提示词？",
 "desc": "Сначала определите, что это за переворот, а затем измените соответствующее предложение. Это проще, чем снести и переписать весь абзац.",
@@ -36,6 +69,38 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261224r.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "AI 模型试跑题怎么出？三份清单",
+"orig": "AI 模型试跑题怎么出？三份清单",
+"desc": "图像看文字和商品外形，视频看人物和动作，编程看改动范围，一道题只查一两个问题",
+"date": "2026-12-24T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261224p.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "Kimi Code 不再按周限量，但月度额度可能花得更快",
+"orig": "Kimi Code 不再按周限量，但月度额度可能花得更快",
+"desc": "周限制取消后，真正的上限变成了每 30 天一池、多个功能共用的额度",
+"date": "2026-12-24T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261224d.html",
 "kind": [
 "k-art",
 "статья net.coffee"
@@ -68,6 +133,23 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261224b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "能在手机上跑 Claude Code 的 DSH-Go 从 GitHub 消失一夜，现已恢复访问",
+"orig": "能在手机上跑 Claude Code 的 DSH-Go 从 GitHub 消失一夜，现已恢复访问",
+"desc": "开发者称是垃圾内容过滤误判；仓库 24 日上午已能正常打开，issue 列表里留下了一段八个多小时的空白",
+"date": "2026-12-24T00:00:00Z",
+"tags": [
+"Claude",
+"Claude Code"
+],
+"url": "https://ip.net.coffee/claude/news/20261224a.html",
 "kind": [
 "k-art",
 "статья net.coffee"
@@ -463,70 +545,6 @@
 "group": "Статьи net.coffee"
 },
 {
-"title": "Канзас объявляет чрезвычайную ситуацию из-за вторжения агента искусственного интеллекта",
-"orig": "堪萨斯为一次 AI 代理入侵宣布灾难紧急状态",
-"desc": "Система была отключена более чем на десять дней, прежде чем был отдан приказ о стихийном бедствии. За этим стояла серия атак, затронувшая более 30 штатов, и новый противник, вызвавший головную боль у государственных информационных департаментов.",
-"date": "2026-12-23T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261223b.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Мета использует Музу Эмбер, чтобы бросить вызов Клоду Хайку, соревнуясь за работу по дому в разумном теле.",
-"orig": "Meta 用 Muse Ember 叫板 Claude Haiku，争的是智能体里的杂活",
-"desc": "Большая модель отвечает за планирование, а маленькая — за выполнение поручений. Такое разделение труда давно знакомо пользователям Клода, и теперь Мета хочет снизить цену на поручения.",
-"date": "2026-12-23T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261223a.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Интерфейс метамодели копирует OpenAI SDK, Muse Ember снижает цену до 7 центов",
-"orig": "Meta 模型接口照搬 OpenAI SDK，Muse Ember 把价格压到 7 美分",
-"desc": "Просто измените строку base_url, чтобы прорезать ее. Meta превращает формат интерфейса, установленный OpenAI, в собственный канал атаки.",
-"date": "2026-12-23T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/gpt/news/20261223a.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "MiniMax объединяет четыре отечественные компании EDA, а M4 самостоятельно завершает процесс проектирования чипа-ускорителя.",
-"orig": "MiniMax 拉上四家国产 EDA，M4 独立走完一颗加速器芯片的设计流程",
-"desc": "Более 4 миллионов логических элементов, 12 квадратных миллиметров макета и две платы проверки FPGA: полный пробный запуск крупномасштабной модели чипа и барьер, который он еще не преодолел.",
-"date": "2026-12-23T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261223a.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
 "title": "Claude Code v2.1.356",
 "orig": "",
 "desc": "Исправлены ошибки и повышена надежность",
@@ -773,23 +791,6 @@
 "Claude"
 ],
 "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
-"kind": [
-"k-rel",
-"новая версия"
-],
-"src": "GitHub anthropics/claude-code",
-"group": "Claude Code"
-},
-{
-"title": "Claude Code v2.1.350",
-"orig": "",
-"desc": "Исправлены ошибки и повышена надежность",
-"date": "2026-12-16T19:45:09Z",
-"tags": [
-"Claude Code",
-"Claude"
-],
-"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
 "kind": [
 "k-rel",
 "новая версия"
