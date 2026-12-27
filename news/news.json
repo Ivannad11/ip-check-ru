@@ -1,16 +1,15 @@
 {
-"updated": "2026-12-26T20:57:58Z",
+"updated": "2026-12-27T00:54:44Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
-"Статус OpenAI"
-],
-"sources_failed": [
+"Статус OpenAI",
 "Claude Code",
 "Codex",
 "Gemini CLI",
 "MCP"
 ],
+"sources_failed": [],
 "items": [
 {
 "title": "На каком кадре следует остановить окончание AI-видео, прежде чем оно будет продлено?",
