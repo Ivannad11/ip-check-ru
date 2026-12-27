@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T07:22:05Z",
+"updated": "2026-12-27T15:28:04Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
@@ -11,6 +11,55 @@
 ],
 "sources_failed": [],
 "items": [
+{
+"title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+"orig": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+"desc": "The issue affecting Claude Code on the web and Claude Cowork has been resolved. Some files in cloud sessions may be missing or damaged as a result. Check files from sessions, chats and project threads used between 02:40 PT / 10:40 UTC and 03:30 PT / 11:30 UTC on December 27, continue in a new session if files look missing or damaged, and don't delete or archive the old session.",
+"date": "2026-12-27T11:21:30.516Z",
+"tags": [
+"Claude",
+"Claude Code"
+],
+"url": "https://stspg.io/228ghwd6fym2",
+"kind": [
+"k-ok",
+"мелкий сбой · решено"
+],
+"src": "status.claude.com",
+"group": "Статус Claude"
+},
+{
+"title": "AI 古迹复原火了，「复原示意」四个字不能省",
+"orig": "AI 古迹复原火了，「复原示意」四个字不能省",
+"desc": "从圆明园十余年的数字复原到一张手机遗址照，AI 把复原变快了，也把推演和证据之间那条线变得更容易被裁掉。",
+"date": "2026-12-27T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261227z.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "AI 延长视频淡掉？先删多余的动作",
+"orig": "AI 延长视频淡掉？先删多余的动作",
+"desc": "主体淡掉、画面叠化、季节突变，三种毛病分开认，各改一句提示词",
+"date": "2026-12-27T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261227r.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
 {
 "title": "На каком кадре следует остановить окончание AI-видео, прежде чем оно будет продлено?",
 "orig": "AI 视频延长前，片尾该停在哪一帧？",
@@ -36,6 +85,22 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261227p.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "红包封面图超过 500KB，先裁尺寸再压缩体积",
+"orig": "红包封面图超过 500KB，先裁尺寸再压缩体积",
+"desc": "957×1278、500KB 以内，裁剪在前、压缩在后，羊脸和文字避开头像那一块",
+"date": "2026-12-27T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261227o.html",
 "kind": [
 "k-art",
 "статья net.coffee"
@@ -132,6 +197,22 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261227b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "首尔大学教授疑研究设想外泄，宣布停用 Claude",
+"orig": "首尔大学教授疑研究设想外泄，宣布停用 Claude",
+"desc": "他说证明不了两者有关，但信任已经受损；邮件内容和发件人至今没有公开",
+"date": "2026-12-27T00:00:00Z",
+"tags": [
+"Claude"
+],
+"url": "https://ip.net.coffee/claude/news/20261227a.html",
 "kind": [
 "k-art",
 "статья net.coffee"
@@ -423,70 +504,6 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261225s.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Что делать, если текст на плакате AI неправильный? Навыки сокращения идеограммы 4 слов",
-"orig": "AI 海报上的文字出错怎么办？Ideogram 4 减字校对技巧",
-"desc": "Слова должны быть меньше, располагаться горизонтально и корректироваться слово в слово после рисования. Оставьте безошибочную информацию, такую как номер телефона и адрес, просто пустым и добавьте",
-"date": "2026-12-25T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261225r.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Как мне сделать плакат с искусственным интеллектом, если я не умею писать подсказки? Учебное пособие по компоновке перетаскиваемых рамок PixTV",
-"orig": "不会写提示词，怎么做 AI 海报？PixTV 拖框排版教程",
-"desc": "Заголовок, основная часть и информация занимают отдельный кадр. Прежде чем рисовать картинку, необходимо сначала посмотреть, где тесно, а где пусто, а затем решить, какие слова-подсказки экспортировать.",
-"date": "2026-12-25T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261225q.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Как написать плакат с идеограммой 4 в формате JSON? bbox сначала вверх, затем влево",
-"orig": "Ideogram 4 海报 JSON 怎么写？bbox 先上后左",
-"desc": "Существует только одно обязательное поле верхнего уровня. В чем легко ошибиться, так это в последовательности координат и последовательности полей. Во вложении пример как это изменить.",
-"date": "2026-12-25T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261225p.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Как писать раскадровки для короткометражных анимационных фильмов с искусственным интеллектом? Сначала напишите шесть предложений «потому что»",
-"orig": "AI 动画短片分镜怎么写？先写六句「因为所以」",
-"desc": "Пусть сначала у всего будет причина, а потом считайте секунды по действию. Объясните выбор и его цену доходчиво за 30 секунд.",
-"date": "2026-12-25T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261225n.html",
 "kind": [
 "k-art",
 "статья net.coffee"
@@ -1370,24 +1387,6 @@
 "Claude"
 ],
 "url": "https://stspg.io/qqf00d9r7pm4",
-"kind": [
-"k-ok",
-"крупный сбой · решено"
-],
-"src": "status.claude.com",
-"group": "Статус Claude"
-},
-{
-"title": "Повышенный уровень ошибок в claude.ai, Claude API и Claude Code.",
-"orig": "Elevated errors on claude.ai, the Claude API, and Claude Code",
-"desc": "Проблема, затрагивающая несколько поверхностей, решена.",
-"date": "2026-11-13T13:09:50.199Z",
-"tags": [
-"Claude",
-"Claude Code",
-"API"
-],
-"url": "https://stspg.io/264r547qtkky",
 "kind": [
 "k-ok",
 "крупный сбой · решено"
