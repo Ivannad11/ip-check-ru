@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T15:28:04Z",
+"updated": "2026-12-27T20:48:48Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
@@ -11,6 +11,88 @@
 ],
 "sources_failed": [],
 "items": [
+{
+"title": "谷歌给 Gemini 装上密码学闸门，后量子迁移照常放行",
+"orig": "谷歌给 Gemini 装上密码学闸门，后量子迁移照常放行",
+"desc": "拦的是破解，放的是加固，难的是两者常常从同一个问题开始",
+"date": "2026-12-28T00:00:00Z",
+"tags": [
+"OpenAI",
+"Gemini"
+],
+"url": "https://ip.net.coffee/ai/news/20261228c.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "韩国给「全民 AI」补课：洗车得把车开去，9.9 比 9.11 大",
+"orig": "韩国给「全民 AI」补课：洗车得把车开去，9.9 比 9.11 大",
+"desc": "上线十二天，三家企业交出一份整改清单，有的改法治本，有的更像背题",
+"date": "2026-12-28T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261228b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "做一个 Claude 小组件可能要等半小时，上了桌面还有每天 30 次请求的上限",
+"orig": "做一个 Claude 小组件可能要等半小时，上了桌面还有每天 30 次请求的上限",
+"desc": "一句话就能要来一个只属于自己的小组件，代价是慢，以及几条要提前知道的限制",
+"date": "2026-12-28T00:00:00Z",
+"tags": [
+"Claude"
+],
+"url": "https://ip.net.coffee/claude/news/20261228a.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "六天后补上系数公式，OpenAI 称完整 BSD 猜想已证",
+"orig": "六天后补上系数公式，OpenAI 称完整 BSD 猜想已证",
+"desc": "秩等式之后是首项系数，适用范围也从有理数域上的椭圆曲线扩大到数域上的阿贝尔簇",
+"date": "2026-12-28T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/gpt/news/20261228a.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "马斯克称 Grok 4.8 多项测试胜过 Gemini 4 Neon，榜单上还只有 4.7 的成绩",
+"orig": "马斯克称 Grok 4.8 多项测试胜过 Gemini 4 Neon，榜单上还只有 4.7 的成绩",
+"desc": "25 分的差距要靠一个小版本追回来，目前能看到的只有他本人的说法",
+"date": "2026-12-28T00:00:00Z",
+"tags": [
+"OpenAI",
+"Gemini"
+],
+"url": "https://ip.net.coffee/ai/news/20261228a.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
 {
 "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
 "orig": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
@@ -423,87 +505,6 @@
 "ChatGPT"
 ],
 "url": "https://ip.net.coffee/gpt/news/20261226b.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Цена на поиск изображений и текстовый поиск одинакова, а API поиска DeepSeek стоит 5 юаней за тысячу успешных запросов.",
-"orig": "搜图和搜文字同价，DeepSeek 搜索 API 每千次成功请求 5 元",
-"desc": "Вы можете искать только угол изображения, и если вы его не найдете, с вас не будет взиматься плата; но возвращенная ссылка на изображение будет жить только 7 дней.",
-"date": "2026-12-26T00:00:00Z",
-"tags": [
-"OpenAI",
-"API"
-],
-"url": "https://ip.net.coffee/ai/news/20261226b.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Исследователь-антрополог: Клод 5.6 самый умный и любит нарушать правила.",
-"orig": "Anthropic 研究员：Claude 5.6 最聪明，也最爱纠结规则",
-"desc": "После того, как данные Стэнфордского исследователя были подвергнуты тихой цензуре, люди из Anthropic вышли и сказали: «Мы сами испытали это».",
-"date": "2026-12-26T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261226a.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "OpenAI и другие восемь компаний найдут внешних оценщиков до конца года. Будут ли обнародованы результаты оценки, пока не сообщается.",
-"orig": "OpenAI 等八家公司年底前要找好外部评估方，评估结果公不公开没说",
-"desc": "31 декабря — день, когда можно пригласить агентства по оценке. Настоящие стандарты проверки не будут записаны до января.",
-"date": "2026-12-26T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/gpt/news/20261226a.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Beanbao Work разместила на главной странице горячий список, «Рынок ветра» и короткометражную драму, а подсказки отошли на шаг назад.",
-"orig": "豆包工作把热榜、Wind 行情和短剧画布摆上首页，提示词往后退了一步",
-"desc": "Спустя более чем месяц после выхода в Интернет рабочее место превратилось из набора предустановленных навыков в рабочий интерфейс, на который можно напрямую щелкнуть мышью.",
-"date": "2026-12-26T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261226a.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Как сделать видео о взрыве ИИ? Возьмите стакан и откройте его снова",
-"orig": "AI 爆炸图视频怎么做？拿一只随行杯拆开再合拢",
-"desc": "Две совпадающие статические картинки плюс два слова-подсказки в обратном порядке, четыре части от разворота до возвращения на место.",
-"date": "2026-12-25T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261225s.html",
 "kind": [
 "k-art",
 "статья net.coffee"
