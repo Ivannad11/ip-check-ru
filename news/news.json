@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T17:45:18Z",
+"updated": "2026-12-30T23:46:00Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
@@ -11,6 +11,70 @@
 ],
 "sources_failed": [],
 "items": [
+{
+"title": "小米机器人连折 3294 个料箱，换到陌生环境约一半任务能做完",
+"orig": "小米机器人连折 3294 个料箱，换到陌生环境约一半任务能做完",
+"desc": "工厂里的一件事和家里的几十件事，难度不在一个量级",
+"date": "2026-12-31T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261231c.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "连改一百轮要花 2 美元：Qwen-Image-3.5 的价格和一致性开关",
+"orig": "连改一百轮要花 2 美元：Qwen-Image-3.5 的价格和一致性开关",
+"desc": "用 AI 改图的人大多碰到过：让它换件外套，外套换好了，脸也跟着变了一点。再改几轮，封面上的字开始糊，背景里的杯子挪了位置。每一轮的误差都很小，叠起来就认不出原图了。千问自己的说法是，过去改三到五轮就可能出现这种情况。",
+"date": "2026-12-31T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261231b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "SpaceX 工程师偷偷拿 Claude 训练 Grok 一年多，Anthropic 投诉后项目被叫停",
+"orig": "SpaceX 工程师偷偷拿 Claude 训练 Grok 一年多，Anthropic 投诉后项目被叫停",
+"desc": "计划收集一百万条编程记录，停下来时完成了十分之一",
+"date": "2026-12-31T00:00:00Z",
+"tags": [
+"Claude"
+],
+"url": "https://ip.net.coffee/claude/news/20261231a.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "Seedance 3.0 拟在春节前后推出，45 亿美元年化收入被字节否认",
+"orig": "Seedance 3.0 拟在春节前后推出，45 亿美元年化收入被字节否认",
+"desc": "新模型的方向比较清楚，营收数字双方各执一词",
+"date": "2026-12-31T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20261231a.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
 {
 "title": "HappyWan продлил длинный план до 45 секунд, как разделить 70-канальный эталон",
 "orig": "HappyWan 把长镜头拉到 45 秒，70 路参考怎么分",
@@ -424,72 +488,6 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261228e.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Майнинговый троянец нацелен на компьютеры, разрабатывающие искусственный интеллект, файл входа в систему Claude Code загружен полностью",
-"orig": "挖矿木马盯上 AI 开发电脑，Claude Code 登录文件被整份上传",
-"desc": "Видеокарта используется для майнинга, а учетная запись — для хищения; в техническом отчете даже указано, какой файл читать.",
-"date": "2026-12-28T00:00:00Z",
-"tags": [
-"Claude",
-"Claude Code"
-],
-"url": "https://ip.net.coffee/claude/news/20261228d.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Трамп отказывается подписывать закон о контроле над экспортом чипов, который все равно вступит в силу в первый день Нового года",
-"orig": "特朗普不肯签字，芯片出口管制法案元旦照样生效",
-"desc": "Обе палаты приняли решение без возражений, и президент возражал, но не наложил вето; В будущем, если вы хотите ослабить ограничения на китайские чипы искусственного интеллекта, вы должны сначала пройти через Конгресс.",
-"date": "2026-12-28T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261228d.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Удаленный ответ инженера выдвинул на передний план первую красную строку конституции Клода.",
-"orig": "工程师一条删掉的回复，把 Claude 宪法的第一条红线推上台面",
-"desc": "Это личное мнение сотрудников. В первоначальном тексте Конституции этого не говорится; но это оставляет пробел, который требует объяснения.",
-"date": "2026-12-28T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261228c.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Google устанавливает криптографические шлюзы на Gemini, как обычно, позволяя осуществлять постквантовую миграцию",
-"orig": "谷歌给 Gemini 装上密码学闸门，后量子迁移照常放行",
-"desc": "Что заблокировано, то трескается, что высвобождается, то и есть усиление. Сложность в том, что они часто начинают с одной и той же проблемы.",
-"date": "2026-12-28T00:00:00Z",
-"tags": [
-"OpenAI",
-"Gemini"
-],
-"url": "https://ip.net.coffee/ai/news/20261228c.html",
 "kind": [
 "k-art",
 "статья net.coffee"
