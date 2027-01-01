@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T02:50:06Z",
+"updated": "2027-01-01T11:23:17Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
@@ -27,6 +27,71 @@
 ],
 "src": "status.openai.com",
 "group": "Статус OpenAI"
+},
+{
+"title": "踢球、抬沙发、捡苹果，第三代 Optimus 首次亮相还留了一次失手",
+"orig": "踢球、抬沙发、捡苹果，第三代 Optimus 首次亮相还留了一次失手",
+"desc": "特斯拉称全程没有遥控，但视频经过剪辑，没说每个镜头拍了几次，也没有公布参数和价格",
+"date": "2027-01-01T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20270101c.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "OpenAI 三季度亏 135 亿美元，超过 Anthropic 成立以来的总和",
+"orig": "OpenAI 三季度亏 135 亿美元，超过 Anthropic 成立以来的总和",
+"desc": "同一个季度还流传着 109 亿美元的说法，两个数字的差别可能就在股权激励",
+"date": "2027-01-01T00:00:00Z",
+"tags": [
+"OpenAI",
+"Claude"
+],
+"url": "https://ip.net.coffee/gpt/news/20270101b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "华为 Atlas 650E 单卡每秒 5000 个 token，成绩单要连测试条件一起读",
+"orig": "华为 Atlas 650E 单卡每秒 5000 个 token，成绩单要连测试条件一起读",
+"desc": "5000 是一张卡同时服务很多人的总量，8.1 毫秒是单个用户的最快体验，两个数字不在同一种工况下",
+"date": "2027-01-01T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20270101b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "Claude 聊天标题误传反欺诈商两年半，Anthropic 首席技术官道歉",
+"orig": "Claude 聊天标题误传反欺诈商两年半，Anthropic 首席技术官道歉",
+"desc": "完整对话没有外传，但标题可能原样引用你输入的话；手机端要升到 1.260709 或更高版本",
+"date": "2027-01-01T00:00:00Z",
+"tags": [
+"Claude"
+],
+"url": "https://ip.net.coffee/claude/news/20270101a.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
 },
 {
 "title": "Даже если переключатель анализа выключен, десктопная версия ChatGPT все равно загружает код: OpenAI признает, что это уязвимость, оставленная в июне",
@@ -64,15 +129,15 @@
 {
 "title": "Некоторые покупки в приложении Claude для iOS не удались или были задержаны.",
 "orig": "Some purchases in the Claude iOS app failed or were delayed",
-"desc": "Небольшая доля покупок в приложении Claude iOS по-прежнему задерживается, и мы продолжаем над этим работать. Если с вас списали средства, но вы не видите свой план, не покупайте снова: перейдите в «Настройки» > «Оплата» > «Восстановить покупки» и повторите попытку через несколько минут, если первая попытка не сработала.",
+"desc": "The issue affecting purchases in the Claude iOS app has been resolved. Impact occurred from 07:10 PT / 15:10 UTC on December 31 to 13:20 PT / 21:20 UTC on December 31. If you were charged and still don't see your plan, go to Settings > Billing > Restore purchases.",
 "date": "2026-12-31T17:31:41.659Z",
 "tags": [
 "Claude"
 ],
 "url": "https://stspg.io/zl2sv0ql20c3",
 "kind": [
-"k-inc",
-"мелкий сбой · наблюдают"
+"k-ok",
+"мелкий сбой · решено"
 ],
 "src": "status.claude.com",
 "group": "Статус Claude"
@@ -456,71 +521,6 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261230b.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "В настольной версии Claude также есть два инструмента для снятия отпечатков пальцев: один работает в обычном режиме, а другой в настоящее время закрыт.",
-"orig": "Claude 桌面版还有两款指纹工具，一款照常运行，一款目前关着",
-"desc": "После удаления Umber Finch на странице входа был замечен старый антифрод-скрипт.",
-"date": "2026-12-30T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261230a.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Пять последовательных рождественских зачисток подходят к концу, Тибо заявил, что Кодекс не будет перезагружаться в ближайшее время",
-"orig": "圣诞五连清零收官，Tibo 说 Codex 近期不再重置",
-"desc": "День, когда будет заполнена последняя квота, определяет день обновления в начале января.",
-"date": "2026-12-30T00:00:00Z",
-"tags": [
-"OpenAI",
-"Codex"
-],
-"url": "https://ip.net.coffee/gpt/news/20261230a.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Кластер Moore Thread из 100 000 карточек передал рисунки, но первый заказ еще не размещен.",
-"orig": "摩尔线程十万卡集群交出图纸，第一张订单还没落地",
-"desc": "Какова точность расчета 240 EFLOPS и откуда 95% стабильность? Это надо сверять с объявлением.",
-"date": "2026-12-30T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261230a.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Как конвертировать видео в 3D Gaussian? Пошаговая проверка от извлечения кадра до тренировки",
-"orig": "视频怎么转成 3D 高斯？抽帧到训练逐步检查",
-"desc": "Не спускайтесь вниз, если вы не прошли предыдущий шаг. Оправы с закрытыми глазами и вырезы с отверстиями на этапе обучения станут призраками и пробелами.",
-"date": "2026-12-29T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261229t.html",
 "kind": [
 "k-art",
 "статья net.coffee"
