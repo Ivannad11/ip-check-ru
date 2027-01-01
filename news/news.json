@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T11:23:17Z",
+"updated": "2027-01-01T20:01:56Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
@@ -27,6 +27,38 @@
 ],
 "src": "status.openai.com",
 "group": "Статус OpenAI"
+},
+{
+"title": "一条弧线串起整座城：AI 城市卡点大片拆解",
+"orig": "一条弧线串起整座城：AI 城市卡点大片拆解",
+"desc": "20 秒 39 刀、一条 42% 高度的圆弧、26 动 13 静：拆开看城市卡点片为什么换哪座城都能套。",
+"date": "2027-01-01T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20270101z.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "AI 动漫片头怎么做？先画一张合照",
+"orig": "AI 动漫片头怎么做？先画一张合照",
+"desc": "虚构一部《雾港修灯铺》，从三个角色的合照开始，排 20 秒分镜、做首帧和视频，一路剪到片名亮起",
+"date": "2027-01-01T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20270101p.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
 },
 {
 "title": "踢球、抬沙发、捡苹果，第三代 Optimus 首次亮相还留了一次失手",
@@ -489,38 +521,6 @@
 "Claude"
 ],
 "url": "https://ip.net.coffee/claude/news/20261230b.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Broadcom платит, Oracle платит, OpenAI арендует: как перевести $15,7 млрд в виде кредитов на чипы",
-"orig": "博通出钱、甲骨文买单、OpenAI 租用：157 亿美元芯片贷款怎么转",
-"desc": "Условия двух нормативных документов совпадают, но ни один из них не назван. Имя OpenAI в настоящее время появляется только в отчете.",
-"date": "2026-12-30T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/gpt/news/20261230b.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Ant Lingbo привлекла 6 миллиардов юаней в своем первом раунде финансирования, что в четыре раза больше суммы, о которой сообщалось в августе.",
-"orig": "蚂蚁灵波首轮融资 60 亿元，金额是八月传闻的四倍",
-"desc": "В списке инвестиций есть ряд производственных компаний, но генеральный директор сказал, что отрасль все еще находится на стадии пилотного проекта в небольших масштабах.",
-"date": "2026-12-30T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261230b.html",
 "kind": [
 "k-art",
 "статья net.coffee"
