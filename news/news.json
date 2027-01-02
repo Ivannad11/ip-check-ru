@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T20:01:56Z",
+"updated": "2027-01-02T01:19:07Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
@@ -11,6 +11,22 @@
 ],
 "sources_failed": [],
 "items": [
+{
+"title": "AI 配乐提示词怎么写？动漫片头示例",
+"orig": "AI 配乐提示词怎么写？动漫片头示例",
+"desc": "速度、乐器、起伏、收尾各写到什么程度，曲子出来后怎么听，像某首歌时该改哪里",
+"date": "2027-01-02T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20270102p.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
 {
 "title": "Повышенный уровень ошибок в работе и проектах ChatGPT.",
 "orig": "Elevated errors with ChatGPT Work and Projects",
@@ -505,22 +521,6 @@
 "Gemini"
 ],
 "url": "https://ip.net.coffee/ai/news/20261230c.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "«Человечество будет навсегда безработным» снова тиражируется, а в популярном ролике пропущено слово «нет»",
-"orig": "「人类将永久失业」再度流传，走红剪辑漏掉了一句“不会”",
-"desc": "Шестнадцать секунд часового интервью длились с ограничениями по времени, альтернативными последовательностями и заявлениями о замедлении, оставленными за кадром.",
-"date": "2026-12-30T00:00:00Z",
-"tags": [
-"Claude"
-],
-"url": "https://ip.net.coffee/claude/news/20261230b.html",
 "kind": [
 "k-art",
 "статья net.coffee"
