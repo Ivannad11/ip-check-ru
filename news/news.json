@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T01:19:07Z",
+"updated": "2027-01-02T07:58:10Z",
 "sources_ok": [
 "Статьи net.coffee",
 "Статус Claude",
@@ -12,6 +12,22 @@
 "sources_failed": [],
 "items": [
 {
+"title": "拿 AI Live2D 形象开播前，先把面捕这几项调对",
+"orig": "拿 AI Live2D 形象开播前，先把面捕这几项调对",
+"desc": "形象生成只要几分钟，开播时角色抖不抖、嘴跟不跟得上，取决于开播前那十分钟的调参。",
+"date": "2027-01-02T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20270102z.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
 "title": "AI 配乐提示词怎么写？动漫片头示例",
 "orig": "AI 配乐提示词怎么写？动漫片头示例",
 "desc": "速度、乐器、起伏、收尾各写到什么程度，曲子出来后怎么听，像某首歌时该改哪里",
@@ -20,6 +36,39 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20270102p.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "Grok 5 准备放行用户自研 AI 模型，切到别家模型就不算数",
+"orig": "Grok 5 准备放行用户自研 AI 模型，切到别家模型就不算数",
+"desc": "马斯克先说了「不设限」，条款随后才准备跟上；蒸馏、Grok Bot 和第三方模型仍在限制之内",
+"date": "2027-01-02T00:00:00Z",
+"tags": [
+"OpenAI"
+],
+"url": "https://ip.net.coffee/ai/news/20270102b.html",
+"kind": [
+"k-art",
+"статья net.coffee"
+],
+"src": "ip.net.coffee/news",
+"group": "Статьи net.coffee"
+},
+{
+"title": "Antigravity 八天送出三次 Gemini 满额，上一段空档却有 19 天",
+"orig": "Antigravity 八天送出三次 Gemini 满额，上一段空档却有 19 天",
+"desc": "没有固定日程的赠送越密，越难看清套餐本来有多少",
+"date": "2027-01-02T00:00:00Z",
+"tags": [
+"OpenAI",
+"Gemini"
+],
+"url": "https://ip.net.coffee/ai/news/20270102a.html",
 "kind": [
 "k-art",
 "статья net.coffee"
@@ -472,55 +521,6 @@
 "OpenAI"
 ],
 "url": "https://ip.net.coffee/ai/news/20261230p.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Клиенты Nvidia начинают открыто говорить о запасных шинах, а производство ТПУ Google будет равным в следующем году",
-"orig": "英伟达的客户开始公开谈备胎，谷歌 TPU 明年产量要追平",
-"desc": "Чипов по-прежнему не хватает, но изменилось то, что покупатели осмелились назвать другие компании.",
-"date": "2026-12-30T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261230e.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Данные PlayStation можно использовать для обучения ИИ, игроки получат письмо не раньше, чем через три месяца после вступления условий в силу.",
-"orig": "PlayStation 数据可用于训练 AI，条款生效三个月后玩家才收到信",
-"desc": "В письме не было упомянуто слово «обучение», а в настройках найти соответствующий переключатель не удалось.",
-"date": "2026-12-30T00:00:00Z",
-"tags": [
-"OpenAI"
-],
-"url": "https://ip.net.coffee/ai/news/20261230d.html",
-"kind": [
-"k-art",
-"статья net.coffee"
-],
-"src": "ip.net.coffee/news",
-"group": "Статьи net.coffee"
-},
-{
-"title": "Google подтверждает, что коды двух моделей Gemini 4 были украдены, и неясно, потерялись ли веса.",
-"orig": "谷歌确认两款 Gemini 4 模型代码被盗，权重有没有丢没说",
-"desc": "Вторжения произошли в канун Рождества и в первый день Рождества, при этом злоумышленники использовали уязвимости, связанные с учетными данными сотрудников.",
-"date": "2026-12-30T00:00:00Z",
-"tags": [
-"OpenAI",
-"Gemini"
-],
-"url": "https://ip.net.coffee/ai/news/20261230c.html",
 "kind": [
 "k-art",
 "статья net.coffee"
